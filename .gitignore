@@ -6,7 +6,9 @@ models/*.pth
 models/*.pt
 
 # Outputs
-outputs/
+outputs/*
+!outputs/*.png
+!outputs/*.jsons
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
